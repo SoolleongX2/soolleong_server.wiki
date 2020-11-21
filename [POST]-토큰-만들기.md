@@ -10,9 +10,14 @@
 ## Response
 |name | type | description |
 |:---:|:---:|:--:|
-|success|Boolean|성공여부|
-|message|String|메세지|
-|data|Object|데이터
+|token|String|토큰|
+|user|Object|생성된 유저 정보
+
+### user
+|name | type | description |
+|:---:|:---:|:--:|
+|uuid|String|기기 고유 아이디|
+
 
 ## Sample
 
@@ -32,7 +37,6 @@
     "data": {
         "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNjA1OTgzNzQyLCJleHAiOjE2MDYwMDg5NDIsImlzcyI6InNvb2xsZXVuZyJ9.jN_jMoBWObEYH6t2SUnGser3yUOjCMzlel5QJOfvSc4",
         "user": {
-            "id": 2,
             "uuid": "hyeon"
         }
     }
