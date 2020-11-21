@@ -12,6 +12,7 @@
 |:---:|:---:|:--:|
 |token|String|토큰|
 |uuid|String|기기 고유 식별자
+|isGoal|Boolean|목표 설정 여부
 
 
 ## Sample
@@ -30,8 +31,9 @@
     "success": true,
     "message": "로그인 성공.",
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNjA1OTg0NjA5LCJleHAiOjE2MDYwMDk4MDksImlzcyI6InNvb2xsZXVuZyJ9.2IzPiBdsZ5pmLriSO2vrCn2g43UsSo2pEkofQqw7X5s",
-        "uuid": "hyeon"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNjA1OTkyNDY5LCJleHAiOjE2MDYwMTc2NjksImlzcyI6InNvb2xsZXVuZyJ9.Z1rhoCSQ35yHx1e0fjrSfKBZ6nI_IwYgPCkPgX36Sks",
+        "uuid": "yoeng",
+        "isGoal": true
     }
 }
 ```
