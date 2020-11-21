@@ -11,12 +11,7 @@
 |name | type | description |
 |:---:|:---:|:--:|
 |token|String|토큰|
-|user|Object|생성된 유저 정보
-
-### user
-|name | type | description |
-|:---:|:---:|:--:|
-|uuid|String|기기 고유 아이디|
+|uuid|String|기기 고유 식별자
 
 
 ## Sample
@@ -33,12 +28,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원 가입 성공.",
+    "message": "로그인 성공.",
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNjA1OTgzNzQyLCJleHAiOjE2MDYwMDg5NDIsImlzcyI6InNvb2xsZXVuZyJ9.jN_jMoBWObEYH6t2SUnGser3yUOjCMzlel5QJOfvSc4",
-        "user": {
-            "uuid": "hyeon"
-        }
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNjA1OTg0NjA5LCJleHAiOjE2MDYwMDk4MDksImlzcyI6InNvb2xsZXVuZyJ9.2IzPiBdsZ5pmLriSO2vrCn2g43UsSo2pEkofQqw7X5s",
+        "uuid": "hyeon"
     }
 }
 ```
