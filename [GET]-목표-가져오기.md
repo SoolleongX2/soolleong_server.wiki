@@ -5,11 +5,6 @@
 |:---:|:---:|:---|:---:|
 |jwt | String | 토큰 | O |
 
-## Request Body
-|name | type | description | required |
-|:---:|:---:|:---|:---:|
-|uuid | String | 기기 고유 식별자 | O |
-|alcoholCount | Int | 별점, 0-4 까지의 정수 | O |
 
 ## Response
 |name | type | description |
