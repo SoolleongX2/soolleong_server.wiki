@@ -48,3 +48,30 @@
    
 }
 ```
+
+**Fail : 유효하지 않은 토큰**
+```javascript
+{
+    "status": 401,
+    "success": false,
+    "message": "유효하지 않은 토큰값입니다."
+}
+```
+
+**Fail : 토큰이 없습니다**
+```javascript
+{
+    "status": 400,
+    "success": false,
+    "message": "토큰 값이 없습니다."
+}
+```
+
+**Fail : 필요한 값이 없습니다**
+```javascript
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
