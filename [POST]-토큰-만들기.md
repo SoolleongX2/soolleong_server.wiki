@@ -12,6 +12,7 @@
 |:---:|:---:|:--:|
 |success|Boolean|성공여부|
 |message|String|메세지|
+|data|Object|데이터
 
 ## Sample
 
