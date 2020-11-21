@@ -1,5 +1,5 @@
 
-# 오늘 음주량 기록하기 (/goals)
+# 오늘 음주량 기록하기 (/record)
 
 ## Request Header 
 |name | type | description | required |
