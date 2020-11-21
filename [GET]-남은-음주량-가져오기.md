@@ -1,5 +1,5 @@
 
-# 남은 음주량 가져오기
+# 남은 음주량 가져오기(/records)
 
 ## Request Header 
 |name | type | description | required |
