@@ -5,7 +5,7 @@
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---|:---:|
-|token | String | 토큰 | O |
+|jwt | String | 토큰 | O |
 
 ## Request Body
 |name | type | description | required |
