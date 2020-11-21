@@ -11,14 +11,14 @@
 |name | type | description | required |
 |:---:|:---:|:---|:---:|
 |alcoholType | Int | 주종, 소주(1), 맥주(2) | O |
-|bottle | Int | 별점, 0-4 까지의 정수 | O |
+|bottle | Int | 목표 병 수  | O |
 
 ## Response
 |name | type | description |
 |:---:|:---:|:--:|
-|success|Boolean|성공여부|
-|message|String|메세지|
-|data|Object|데이터
+|alcoholType | Int | 주종, 소주(1), 맥주(2) | O |
+|alcoholCount|Int|목표 잔 수 |
+
 
 ## Sample
 
@@ -42,12 +42,8 @@
     "message": "목표 생성 성공",
     "data": {
         "goal": {
-            "id": 3,
-            "UserId": 1,
             "alcoholType": 1,
-            "alcoholCount": 189,
-            "updatedAt": "2020-11-21T18:16:27.198Z",
-            "createdAt": "2020-11-21T18:16:27.198Z"
+            "alcoholCount": 189
         }
    
 }
