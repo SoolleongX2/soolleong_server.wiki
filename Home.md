@@ -6,7 +6,7 @@
 - [POST - /signin (토큰 만들기)](https://github.com/SoolleongX2/soolleong_server/wiki/%5BPOST%5D-%ED%86%A0%ED%81%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 # 목표
-- [POST - /goal (목표 설정하기)]()
+- [POST - /goal (목표 설정하기)](https://github.com/SoolleongX2/soolleong_server/wiki/%5BPOST%5D-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - [GET - /goal (목표 가져오기)]()
 
