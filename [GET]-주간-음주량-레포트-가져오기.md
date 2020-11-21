@@ -13,7 +13,7 @@
 |bottle|Int|병|
 |glass|Int|잔|
 |dayCount|Int|dayCount|
-|goalBottle|Int|이번주 목표 음주량 (병)|
+
 
 
 ## Sample
@@ -27,7 +27,6 @@
     "success": true,
     "message": "이번주 음주량 가져오기 성공",
     "data": {
-        "goalBottle": 27,
         "day": 2,
         "bottle": 2,
         "glass": 0,
