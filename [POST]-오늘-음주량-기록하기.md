@@ -36,15 +36,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "오늘의 음주량 기록 완료",
-    "data": {
-        "id": 5,
-        "day": 1,
-        "alcoholCount": 8,
-        "GoalId": 6,
-        "updatedAt": "2020-11-21T17:02:44.313Z",
-        "createdAt": "2020-11-21T17:02:44.313Z"
-    }
+    "message": "오늘의 음주량 기록 완료"
 }
 ```
 **Fail : 유효하지 않은 토큰**
