@@ -44,3 +44,12 @@
     "message": "필요한 값이 없습니다."
 }
 ```
+
+**Fail : 내부 서버 오류**
+```javascript
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류."
+}
+```
