@@ -1,5 +1,5 @@
 
-# 토큰 만들기
+# 토큰 만들기 (/users/signin)
 
 ## Request Body
 |name | type | description | required |
