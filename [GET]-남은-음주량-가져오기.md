@@ -61,3 +61,12 @@
     "message": "목표 가져오기 실패"
 }
 ```
+
+**Fail : 내부 서버 오류**
+```javascript
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류."
+}
+```
