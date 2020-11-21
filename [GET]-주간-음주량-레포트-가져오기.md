@@ -1,5 +1,5 @@
 
-# 주간 음주량 레포트 가져오기
+# 주간 음주량 레포트 가져오기 (/records/week)
 
 ## Request Header 
 |name | type | description | required |
