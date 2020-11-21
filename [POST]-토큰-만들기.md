@@ -35,3 +35,12 @@
     }
 }
 ```
+
+**Fail : 필요한 값이 없습니다**
+```javascript
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
