@@ -13,6 +13,7 @@
 |bottle|Int|병|
 |glass|Int|잔|
 |dayCount|Int|dayCount|
+|goalBottle|Int|이번주 목표 음주량 (병)|
 
 
 ## Sample
@@ -26,22 +27,23 @@
     "success": true,
     "message": "이번주 음주량 가져오기 성공",
     "data": {
-        "day": 1,
-        "bottle": 1,
-        "glass": 2,
+        "goalBottle": 27,
+        "day": 2,
+        "bottle": 2,
+        "glass": 0,
         "records": [
             {
                 "month": 11,
-                "day": 23,
-                "bottle": 0,
-                "glass": 1,
+                "day": 21,
+                "bottle": 1,
+                "glass": 0,
                 "dayCount": 1
             },
             {
                 "month": 11,
                 "day": 22,
                 "bottle": 1,
-                "glass": 1,
+                "glass": 0,
                 "dayCount": 2
             }
         ]
