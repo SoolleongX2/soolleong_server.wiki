@@ -1,5 +1,9 @@
 
 # 목표 가져오기(/goals)
+## Request Header 
+|name | type | description | required |
+|:---:|:---:|:---|:---:|
+|jwt | String | 토큰 | O |
 
 ## Request Body
 |name | type | description | required |
